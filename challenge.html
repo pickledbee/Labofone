@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<title>The 7-Day Challenge · Lab of One</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="site-header" class="site-header"></header>
+<main class="wrap challenge-page">
+  <p class="eyebrow">One small experiment a day</p>
+  <h1>The 7-Day Challenge</h1>
+  <p class="lead">Seven of the most powerful experiments, one per day. Check each day off as you go. Finish all seven and print your certificate.</p>
+  <div class="progress big" aria-hidden="true"><div class="progress-fill" id="ch-fill"></div></div>
+  <p id="ch-count" class="ch-count" role="status" aria-live="polite"></p>
+  <ol id="ch-list" class="ch-list"></ol>
+  <section id="certificate" class="certificate-wrap"></section>
+  <section class="panel join-mini">
+    <h2>Want the full 25?</h2>
+    <p>Get one experiment in your inbox each morning for 25 days.</p>
+    <div id="signup"></div>
+  </section>
+</main>
+<footer id="site-footer" class="site-footer"></footer>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script src="challenge.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<title>Lab of One · 25 science-backed experiments to test on yourself</title>
+<meta name="description" content="Don't believe the list. Test it on yourself. 25 free, private experiments from psychology and health research, with honest evidence grades and tools to measure what actually works for you.">
+<meta property="og:title" content="Lab of One">
+<meta property="og:description" content="25 science-backed experiments. Test them on yourself, privately, and see what actually works for you.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="site-header" class="site-header"></header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">25 experiments · free · private</p>
+        <h1>Don't believe the list.<br><span class="hl">Test it on yourself.</span></h1>
+        <p class="lead">Every self-help list promises results. Lab of One lets you check. Pick a finding from psychology or health research, rate how you feel, try it, and rate again. Over time, you see which ideas actually work for <em>you</em>.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#experiments">Browse the 25 experiments</a>
+          <a class="btn btn-ghost" href="challenge.html">Try the 7-day challenge</a>
+        </div>
+        <p class="privacy-line">🔒 No account. No password. What you write never leaves your device.</p>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <p class="card-kicker">Sample lab report</p>
+        <div class="mini-bars">
+          <div class="mini-row"><span>Close the book and recall</span><b class="bar pos w80"></b><i>+2.6</i></div>
+          <div class="mini-row"><span>Send the thank-you</span><b class="bar pos w65"></b><i>+2.1</i></div>
+          <div class="mini-row"><span>Breathe out longer</span><b class="bar pos w45"></b><i>+1.4</i></div>
+          <div class="mini-row"><span>Pause the good stuff</span><b class="bar pos w10"></b><i>+0.3</i></div>
+          <div class="mini-row"><span>Bundle the hard with the fun</span><b class="bar neg w15"></b><i>−0.4</i></div>
+        </div>
+        <p class="card-foot">Your results. Your data. Nobody else's averages.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="how wrap" aria-labelledby="how-title">
+    <h2 id="how-title">How the lab works</h2>
+    <ol class="steps">
+      <li><span class="step-num">1</span><h3>Rate yourself</h3><p>Before you start, rate one thing from 1 to 10, like your mood, focus, or confidence.</p></li>
+      <li><span class="step-num">2</span><h3>Run the experiment</h3><p>Use the built-in tool: a planner, a journal page, a breathing guide, or a timer.</p></li>
+      <li><span class="step-num">3</span><h3>Rate again</h3><p>See the change. Repeat on different days and your Lab Report shows what works for you.</p></li>
+    </ol>
+  </section>
+
+  <section class="grades-explain wrap" aria-labelledby="grades-title">
+    <h2 id="grades-title">Honest about the science</h2>
+    <p class="section-lead">Most lists treat every claim as proven. We grade each finding and link to the study, so you know how much weight to give it.</p>
+    <div class="grade-cards">
+      <div class="grade-card"><span class="grade grade-strong">Strong evidence</span><p>Many studies, often combined in reviews, point the same way.</p></div>
+      <div class="grade-card"><span class="grade grade-moderate">Moderate evidence</span><p>Good experiments support it, but effects can be small or vary.</p></div>
+      <div class="grade-card"><span class="grade grade-early">Early evidence</span><p>Promising, but based on fewer studies or associations that do not prove cause.</p></div>
+    </div>
+  </section>
+
+  <section id="experiments" class="experiments wrap" aria-labelledby="exp-title">
+    <h2 id="exp-title">The 25 experiments</h2>
+    <div class="filters" id="filters" role="group" aria-label="Filter experiments"></div>
+    <div class="exp-grid" id="exp-grid"></div>
+  </section>
+
+  <section id="join" class="join">
+    <div class="wrap join-inner">
+      <div>
+        <p class="eyebrow">Free · 25 days · one email a day</p>
+        <h2>Get one experiment in your inbox each morning</h2>
+        <p>Each email has one finding, one thing to try, and a link to log your before-and-after rating. Your ratings stay on your device. We only keep your email address, and we delete it the moment you unsubscribe.</p>
+      </div>
+      <div id="signup"></div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

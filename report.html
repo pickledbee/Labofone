@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<title>My Lab Report · Lab of One</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="site-header" class="site-header"></header>
+<main class="wrap report-page">
+  <div class="report-head">
+    <div>
+      <p class="eyebrow">Private to you · stored on this device</p>
+      <h1>My Lab Report</h1>
+      <p class="lead">Which experiments actually moved the needle for you? Each bar is your average change from before to after.</p>
+    </div>
+    <button type="button" class="btn btn-primary no-print" id="print-report">🖨 Print or save as PDF</button>
+  </div>
+  <div id="stats" class="stats"></div>
+  <section class="panel">
+    <h2>What works for me</h2>
+    <div id="chart"></div>
+  </section>
+  <section class="panel">
+    <h2>Every run</h2>
+    <div id="runs"></div>
+  </section>
+  <section class="panel">
+    <h2>My journal pages</h2>
+    <div id="journal"></div>
+  </section>
+  <section class="panel no-print" id="backup">
+    <h2>Back up, move, or delete my data</h2>
+    <p>Your lab lives only in this browser. Browsers can clear saved data, and it will not follow you to a new phone or computer by itself. Download a backup file now and then, and use it to restore your lab anywhere.</p>
+    <div class="btn-row">
+      <button type="button" class="btn" id="dl-backup">⬇ Download backup</button>
+      <label class="btn" for="restore-file">⬆ Restore from backup</label>
+      <input type="file" id="restore-file" accept="application/json,.json" class="offscreen">
+      <button type="button" class="btn btn-danger" id="wipe">Delete all my lab data</button>
+    </div>
+    <p id="backup-msg" class="hint" role="status" aria-live="polite"></p>
+  </section>
+</main>
+<footer id="site-footer" class="site-footer"></footer>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="common.js"></script>
+<script src="report.js"></script>
+</body>
+</html>
